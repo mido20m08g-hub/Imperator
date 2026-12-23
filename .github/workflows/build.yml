@@ -152,6 +152,3 @@ jobs:
               }
           }
           EOF
-          cd android
-          chmod +x gradlew
-          ./gradlew assembleDebug
